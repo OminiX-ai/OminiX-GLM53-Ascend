@@ -1,0 +1,9 @@
+[workspace]
+members = ["glm53-ascend"]
+default-members = ["glm53-ascend"]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4

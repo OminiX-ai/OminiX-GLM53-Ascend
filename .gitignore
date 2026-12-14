@@ -1,0 +1,8 @@
+/target/
+**/target/
+*.log
+*.pid
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc
